@@ -1,1 +1,70 @@
-/* Add styles here */
+body {
+    font-family: 'Helvetica Neue', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #005f73;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+main {
+    padding: 1rem;
+}
+
+#meal-recommendations, #workout-recommendation {
+    background: #fff;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #005f73;
+    border-bottom: 2px solid #005f73;
+    padding-bottom: 0.5rem;
+}
+
+.meal-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.meal-card, .workout-card {
+    background: #e9f5f9;
+    border: 1px solid #cce5ed;
+    border-radius: 8px;
+    padding: 1rem;
+    width: 30%;
+    min-width: 200px;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.meal-card h3 {
+    color: #0077b6;
+    margin-top: 0;
+}
+
+@media (max-width: 768px) {
+    .meal-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .meal-card, .workout-card {
+        width: 80%;
+    }
+}
